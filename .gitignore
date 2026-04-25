@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Kotlin
+.kotlin/
+kotlin-js-store/
+
+# Sistema & VS Code
+.DS_Store
+.vscode/
+Thumbs.db
+
+# Ignorar binarios de compilación específicos
+bin/
+gen/
