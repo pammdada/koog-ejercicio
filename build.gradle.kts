@@ -13,6 +13,7 @@ dependencies {
     testImplementation(kotlin("test"))
     implementation("ch.qos.logback:logback-classic:1.4.11")
     implementation("ai.koog:koog-agents:0.7.1")
+    implementation("ai.koog:agents-features-memory:0.7.0")
 }
 
 kotlin {
