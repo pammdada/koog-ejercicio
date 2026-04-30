@@ -21,3 +21,5 @@ Thumbs.db
 # Ignorar binarios de compilación específicos
 bin/
 gen/
+
+koog-a270d-firebase-adminsdk-fbsvc-878fde7c65.json
